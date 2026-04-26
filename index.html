@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>t.tack.com | Premium Tech Store</title>
+    <style>
+        /* Modern CSS Variables */
+        :root {
+            --primary: #2563eb;
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --accent: #3b82f6;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            background: white;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--primary);
+            text-transform: lowercase;
+        }
+
+        .nav-links a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(30, 41, 59, 0.8), rgba(30, 41, 59, 0.8)), 
+                        url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 5%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        /* Products Grid */
+        .container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        /* Product Card */
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            border: 1px solid #e2e8f0;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+        }
+
+        .card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: var(--dark);
+        }
+
+        .price {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin: 15px 0;
+        }
+
+        .specs {
+            list-style: none;
+            padding: 0;
+            font-size: 0.9rem;
+            color: #64748b;
+            margin-bottom: 20px;
+        }
+
+        .buy-btn {
+            display: block;
+            background: var(--primary);
+            color: white;
+            padding: 12px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .buy-btn:hover {
+            background: #1d4ed8;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 40px 5%;
+            text-align: center;
+            margin-top: 100px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">t.tack.com</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Laptops</a>
+            <a href="#">Support</a>
+            <a href="#">Cart</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Next-Gen Tech Packages</h1>
+        <p>Premium quality laptops at unbeatable prices. Guaranteed.</p>
+    </header>
+
+    <div class="container">
+        <div class="section-title">
+            <h2>Our Featured Packages</h2>
+            <p>Select the best power for your work</p>
+        </div>
+
+        <div class="product-grid">
+            <div class="card">
+                <h3>DELL Package</h3>
+                <ul class="specs">
+                    <li>Core i5 Processor</li>
+                    <li>8GB RAM / 256GB SSD</li>
+                    <li>Premium Build Quality</li>
+                </ul>
+                <div class="price">Rs 12,000</div>
+                <a href="#" class="buy-btn">Order Now</a>
+            </div>
+
+            <div class="card">
+                <h3>HP Package</h3>
+                <ul class="specs">
+                    <li>Elite Performance</li>
+                    <li>High Definition Display</li>
+                    <li>Long Battery Life</li>
+                </ul>
+                <div class="price">Rs 11,500</div>
+                <a href="#" class="buy-btn">Order Now</a>
+            </div>
+
+            <div class="card">
+                <h3>LENOVO Package</h3>
+                <ul class="specs">
+                    <li>ThinkPad Series</li>
+                    <li>Durable Keyboard</li>
+                    <li>Business Ready</li>
+                </ul>
+                <div class="price">Rs 11,500</div>
+                <a href="#" class="buy-btn">Order Now</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 t.tack.com - All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
